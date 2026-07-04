@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="Main.css">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>JavaScript Course</title>
+      <script type="module" defer src="Main.js"></script>
+</head>
+<body id="Main">
+      <h1  id="data">Welcome to the JavaScript Course</h1>
+      <p>This course will cover the basics of JavaScript programming.</p>
+      <label for ="ageInput">Enter your age:</label>
+      <input type="number" id="ageInput" min="8" max="100" value="18" step="2">
+
+      <section id="view" class="view">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div>10</div>
+            <div>11</div>
+            <div>12</div>
+      </section>
+
+      <nav>
+            <h3>Navigation</h3>
+      </nav>
+
+<form action="//httpbin.org/post" method="post" >
+<fieldset>
+      <legend>Events Test</legend>
+      <label for="name">Name :</label>
+      <input type="text" id="name" name="name" placeholder="jake" autofocus required>
+      <button type="submit" class="">Submit</button>
+</fieldset>
+</form>
+
+<form id = "second" action="//httpbin.org/post" method="post" >
+<fieldset>
+<legend> USing Event Listners with fetch and Api :</legend>
+<label for="phoneNum"> Phone Namber :</label>
+<input type="text" name="phoneNum" id ="phoneNum" placeholder="+213 - 7 digit" class= "" required autocomplete="on"  >
+<p class="phoneFormat" > 
+      Respect the form : +213 - 7 digit 
+</p>
+</fieldset>
+</form>
+
+<section>
+      <h3>Expense Calculator</h3>
+      <label for="price">Price:</label>
+      <input type="number" id="price" min="0" step="0.01" value="10">
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" min="1" step="1" value="2">
+
+      <label for="tax">Tax (%):</label>
+      <input type="number" id="tax" min="0" max="100" step="0.1" value="10">
+
+      <button type="button" id="calcBtn">Calculate total</button>
+      <p>Total spent: <span id="totalResult">0.00</span></p>
+</section>
+
+</body>
+</html>
